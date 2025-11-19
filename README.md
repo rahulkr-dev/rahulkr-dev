@@ -31,6 +31,41 @@ Building production-ready web platforms with a focus on clean architecture, scal
 
 ---
 
+## Toolbox — Skills with Icons
+While I lean on narrative case studies to explain my work, here’s a quick visual snapshot of the technologies I reach for most often.
+
+### Frontend & Experience
+<div align="left">
+  <img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/redux-original.svg" alt="Redux" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/chakraui.png" alt="Chakra UI" height="40" />
+</div>
+
+### Backend & Services
+<div align="left">
+  <img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/nestjs.svg" alt="NestJS" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/graphql.png" alt="GraphQL" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="40" />
+</div>
+
+### Cloud, DevOps & Productivity
+<div align="left">
+  <img src="https://profilinator.rishav.dev/skills-assets/amazonwebservices-original-wordmark.svg" alt="AWS" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/githubactions.png" alt="GitHub Actions" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/terraformio-icon.svg" alt="Terraform" height="40" />
+  <img src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="40" />
+</div>
+
+---
+
 ## Featured Work
 | Project | Highlights | Stack |
 | --- | --- | --- |
